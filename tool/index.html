@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SG-Transit-Bench Explorer</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/deck.gl@9.0.38/dist.min.js"></script>
+<script src="https://unpkg.com/jszip@3.10.1/dist/jszip.min.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand">SG-Transit-Bench <span>Explorer</span></div>
+  <label title="OD demand used across the explorer: a predefined period or any range of whole hours of one day type">Demand window <select id="win"></select></label>
+  <span id="win-custom" class="hidden"><select id="win-day"></select> <select id="win-start"></select>–<select id="win-end"></select> <button id="win-apply">Apply</button></span>
+  <label>Basemap <select id="basemap">
+    <option value="light">Light</option><option value="dark">Dark</option><option value="osm">OpenStreetMap</option>
+  </select></label>
+  <div class="spacer"></div>
+  <div id="status">Loading…</div>
+</header>
+<main>
+  <aside>
+    <nav id="tabs">
+      <button data-tab="explore" class="active">Explore</button>
+      <button data-tab="demand">Demand</button>
+      <button data-tab="quality">Quality</button>
+      <button data-tab="instances">Instances</button>
+      <button data-tab="compare">Compare</button>
+    </nav>
+
+    <section id="tab-explore" class="tab active">
+      <div class="stats" id="island-stats"></div>
+      <h3>Layers</h3>
+      <div class="layers">
+        <label><input type="checkbox" id="ly-links" checked> Street links</label>
+        <label><input type="checkbox" id="ly-nodes" checked> Nodes (merged stops)</label>
+        <label><input type="checkbox" id="ly-stops"> Raw LTA stops</label>
+        <label><input type="checkbox" id="ly-lta"> All LTA services</label>
+      </div>
+      <h3>Search</h3>
+      <input id="search" type="search" placeholder="Stop code, stop name or service number">
+      <div id="search-results" class="list"></div>
+      <div id="detail"></div>
+    </section>
+
+    <section id="tab-demand" class="tab">
+      <p class="hint">Bubble size is the number of trips starting at each node in the selected hour (average per day). Click a node to see where its trips go.</p>
+      <div class="row">
+        <label>Day <select id="dm-day"><option value="0">Weekday</option><option value="2">Weekend / holiday</option></select></label>
+        <label>Show <select id="dm-dir"><option value="0">Trips starting</option><option value="1">Trips ending</option></select></label>
+      </div>
+      <div class="row">
+        <button id="dm-play">▶ Play</button>
+        <input type="range" id="dm-hour" min="0" max="23" value="8">
+        <b id="dm-hour-label">08:00</b>
+      </div>
+      <label class="inline"><input type="checkbox" id="dm-heat"> Heatmap instead of bubbles</label>
+      <canvas id="dm-chart" width="340" height="120"></canvas>
+      <div id="dm-total" class="hint"></div>
+      <h3>Busiest node pairs <small>(demand window)</small></h3>
+      <div id="dm-top" class="list"></div>
+    </section>
+
+    <section id="tab-quality" class="tab">
+      <p class="hint">Automatic checks found while building the dataset. Click an item to zoom to it.</p>
+      <div id="q-types"></div>
+      <div id="q-list" class="list"></div>
+    </section>
+
+    <section id="tab-instances" class="tab">
+      <h3>Benchmark instances</h3>
+      <div id="inst-list" class="list"></div>
+      <div id="inst-detail"></div>
+      <h3>Make your own instance</h3>
+      <p class="hint">Draw a region, check the preview, then download it in the same format as the released instances.</p>
+      <div class="row">
+        <button id="draw-circle">Circle</button>
+        <button id="draw-poly">Polygon</button>
+        <button id="draw-clear">Clear</button>
+      </div>
+      <div id="circle-ctl" class="row hidden">
+        <label>Radius <input type="range" id="circle-r" min="0.5" max="8" step="0.1" value="2"></label> <b id="circle-r-label">2.0 km</b>
+      </div>
+      <div id="draw-hint" class="hint"></div>
+      <div id="draw-preview"></div>
+      <div class="row">
+        <input id="custom-name" placeholder="Instance name" value="SG-Custom-1">
+        <button id="custom-export" disabled>Download .zip</button>
+      </div>
+      <details><summary class="hint">Download options</summary><div id="custom-dl-opts"></div></details>
+      <pre id="custom-cmd" class="hidden"></pre>
+    </section>
+
+    <section id="tab-compare" class="tab">
+      <p class="hint">Evaluate a route set with the benchmark metrics (the same definitions as <code>sgtb.evaluate</code>) and compare it with the LTA network.</p>
+      <label>Instance <select id="cmp-inst"></select></label>
+      <label>Routes file <input type="file" id="cmp-file" accept=".txt,.csv,.json"></label>
+      <textarea id="cmp-text" rows="4" placeholder="…or paste routes: one route per line, 0-based node indices"></textarea>
+      <div class="row">
+        <button id="cmp-run">Evaluate</button>
+        <button id="cmp-baseline">Use LTA baseline</button>
+        <button id="cmp-cover" class="hidden" title="A few real LTA routes forming a connected network that serves every zone">Use compact LTA cover</button>
+      </div>
+      <div id="cmp-progress" class="hint"></div>
+      <div id="cmp-result"></div>
+      <div class="row">
+        <label>Map colour <select id="cmp-color">
+          <option value="routes">Routes</option>
+          <option value="att">Average trip time from node</option>
+          <option value="delta">Change vs LTA baseline</option>
+        </select></label>
+      </div>
+      <div id="cmp-legend" class="legend"></div>
+      <div id="cmp-routes" class="list"></div>
+    </section>
+  </aside>
+  <div id="map"></div>
+  <div id="tooltip" class="hidden"></div>
+</main>
+<footer>Data: Land Transport Authority (LTA) DataMall, September 2026 · Roads © OpenStreetMap contributors (ODbL) · Basemap © CARTO</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

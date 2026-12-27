@@ -1,0 +1,10 @@
+# Install with: python tools/install_holliday_cfgs.py --holliday-dir <repo>
+csv: true
+n_routes: 29
+min_route_len: 4
+max_route_len: 11
+dataset:
+  type: mumford
+  path: <SG-Transit-Bench>/data/instances/SG-Z20-Yishun/mumford
+  city: SGZ20Yishun
+  scale_dynamically: false

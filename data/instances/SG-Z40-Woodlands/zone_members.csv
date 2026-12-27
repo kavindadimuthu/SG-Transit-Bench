@@ -1,0 +1,241 @@
+zone,global_node_id,stop_code,node_name,is_anchor
+0,24,47189,TAK Products & Svcs,False
+0,28,47179,ComfortDelGro Engrg,False
+0,29,47071,Bef British American Tobacco,False
+0,29,47079,Bef British American Tobacco,False
+0,32,47061,Aft Attap Valley Rd,True
+0,32,47069,Aft Attap Valley Rd,True
+0,36,46711,Bef W'lands Ind Pk E3,False
+0,36,46719,Bef W'lands Ind Pk E3,False
+0,38,47051,Aft W'lands Ind Pk E4,False
+0,38,47059,Aft W'lands Ind Pk E4,False
+1,45,47041,Opp W'lands Auto Hub,True
+1,45,47049,Opp W'lands Auto Hub,True
+2,41,46931,Opp W'lands Spectrum 1,True
+2,48,46941,Opp Nylect Engrg,False
+3,49,47031,Bef Keramat Rd,True
+3,49,47039,Bef Keramat Rd,True
+3,51,47021,Khalsa Cres Drug Rehab Ctr,False
+3,51,47029,Khalsa Cres Drug Rehab Ctr,False
+4,47,46721,Bef W'lands Ind Pk E7,False
+4,47,46729,Bef W'lands Ind Pk E7,False
+4,59,46881,Old Chang Kee Bldg,False
+4,61,46481,Aft W'lands Ind Pk E6,True
+4,61,46489,Aft W'lands Ind Pk E6,True
+4,66,46731,Yew Huat Scaffolding Work,False
+4,66,46739,Yew Huat Scaffolding Work,False
+4,69,46891,Jordon Food Ind,False
+4,72,46901,Blk 15,False
+4,73,46471,Opp Blk 773,False
+4,73,46479,Opp Blk 773,False
+5,67,47201,W'lands Nth Stn,True
+6,90,46101,W'lands Checkpt,True
+6,90,46109,W'lands Checkpt,True
+7,82,46461,Opp Blk 757A CP,False
+7,82,46469,Opp Blk 757A CP,False
+7,85,46801,Aft W'lands Mart,False
+7,85,46809,Aft W'lands Mart,False
+7,92,46791,Blk 722,True
+7,92,46799,Blk 722,True
+7,97,46841,Opp Blk 739A CP,False
+7,109,46811,Blk 726,False
+8,54,47011,Bef W'lands Waterfront Pk,False
+8,54,47019,Bef W'lands Waterfront Pk,False
+8,87,46131,Aft Marsiling Lane,False
+8,87,46139,Aft Marsiling Lane,False
+8,106,46171,Opp Blk 19,True
+8,106,46179,Opp Blk 19,True
+8,108,46121,Opp Marsiling Lane Mkt/FC,False
+8,108,46129,Opp Marsiling Lane Mkt/FC,False
+8,124,46241,Opp Blk 15,False
+8,124,46249,Opp Blk 15,False
+9,83,47671,Opp Admiralty Sec Sch,True
+9,100,47681,Woodsvale Condo,False
+9,101,47661,Blk 788E,False
+10,93,46151,Blk 212,True
+10,93,46159,Blk 212,True
+10,95,46161,GES S'pore,False
+10,95,46169,GES S'pore,False
+10,112,46141,Blk 32,False
+10,112,46149,Blk 32,False
+11,80,47621,Aft Gambas Ave,False
+11,80,47629,Aft Gambas Ave,False
+11,88,46741,Seagate,False
+11,88,46749,Seagate,False
+11,105,47611,Northoaks Condo,True
+11,105,47619,Northoaks Condo,True
+11,128,47651,Blk 684B,False
+11,128,47659,Blk 684B,False
+12,103,46451,Opp Blk 872,False
+12,103,46459,Opp Blk 872,False
+12,116,46301,Progen Bldg,False
+12,116,46309,Progen Bldg,False
+12,120,46261,Republic Poly,False
+12,120,46269,Republic Poly,False
+12,139,46271,Opp Blk 802,True
+12,139,46279,Opp Blk 802,True
+13,107,46431,Blk 880,False
+13,107,46439,Blk 880,False
+13,111,46831,Blk 747A CP,False
+13,114,46411,Blk 869,True
+13,114,46419,Blk 869,True
+13,134,46421,Evergreen Sec Sch,False
+13,134,46429,Evergreen Sec Sch,False
+13,135,46401,Blk 864,False
+13,135,46409,Blk 864,False
+14,122,46441,Blk 875,True
+14,122,46449,Blk 875,True
+14,132,46251,Riverside Sec Sch,False
+15,115,46781,Bef Admiralty Pr Sch,False
+15,115,46789,Bef Admiralty Pr Sch,False
+15,123,46821,Blk 713,False
+15,125,47601,Blk 793,False
+15,125,47609,Blk 793,False
+15,133,46771,Admiralty Stn,True
+15,133,46779,Admiralty Stn,True
+15,145,46761,Blk 706,False
+15,145,46769,Blk 706,False
+15,147,46759,Blk 676A,False
+16,127,46088,Blk 25,False
+16,129,46709,Aft Blk 1,False
+16,130,46111,Blk 23,True
+16,130,46119,Blk 23,True
+16,146,46091,Bef BKE,False
+17,117,46069,W'lands Train Checkpt,True
+17,152,46051,GlobalFoundries/Aft BKE,False
+17,152,46059,GlobalFoundries/Aft BKE,False
+18,121,46311,Blk 18,False
+18,121,46319,Blk 18,False
+18,137,46201,Blk 2,False
+18,137,46209,Blk 2,False
+18,142,46181,Opp Blk 12,True
+18,142,46189,Opp Blk 12,True
+18,144,46191,Blk 120,False
+18,144,46199,Blk 120,False
+18,153,46071,Blk 137,False
+18,153,46079,Blk 137,False
+19,143,47591,Bef Admiralty Stn/Blk 680,True
+19,143,47599,Bef Admiralty Stn/Blk 680,True
+19,148,47751,Blk 691D,False
+19,148,47759,Blk 691D,False
+19,149,47641,Blk 681A,False
+19,149,47649,Blk 681A,False
+19,163,47541,Blk 639,False
+19,163,47549,Blk 639,False
+20,150,46391,Blk 853,True
+20,150,46399,Blk 853,True
+20,154,46281,Blk 825,False
+20,154,46289,Blk 825,False
+21,157,46011,Blk 188A,True
+21,157,46019,Blk 188A,True
+22,165,47009,Woodlands Temp Int,True
+23,162,46691,Opp 888 Plaza,False
+23,162,46699,Opp 888 Plaza,False
+23,166,46661,Opp Blk 896B,False
+23,166,46669,Opp Blk 896B,False
+23,176,46671,Bef 888 Plaza,True
+23,176,46679,Bef 888 Plaza,True
+23,183,46681,Blk 899A,False
+23,183,46689,Blk 899A,False
+24,173,46008,Woodlands Int,True
+24,173,46009,Woodlands Int,True
+25,172,46871,Blk 644,False
+25,172,46879,Blk 644,False
+25,182,46851,Blk 664,False
+25,182,46859,Blk 664,False
+25,187,46861,Opp Blk 624B,True
+25,187,46869,Opp Blk 624B,True
+26,177,46291,Blk 106,False
+26,177,46299,Blk 106,False
+26,186,46551,Opp Blk 101,True
+26,186,46559,Opp Blk 101,True
+27,160,46501,Marsiling Pk,False
+27,160,46509,Marsiling Pk,False
+27,180,46581,Blk 146,False
+27,180,46589,Blk 146,False
+27,190,46511,Opp Blk 144,True
+27,190,46519,Opp Blk 144,True
+27,191,46571,Blk 154,False
+27,191,46579,Blk 154,False
+27,192,46561,Blk 178,False
+27,192,46569,Blk 178,False
+28,196,47551,Blk 630,True
+28,196,47559,Blk 630,True
+28,208,47561,Blk 620,False
+28,208,47569,Blk 620,False
+29,170,46631,W'lands Stn Exit 5,False
+29,170,46639,W'lands Stn Exit 5,False
+29,185,46641,Blk 894C,False
+29,185,46649,Blk 894C,False
+29,194,47581,Opp Blk 521,False
+29,194,47589,Opp Blk 521,False
+29,197,46321,W'lands Civic Ctr,False
+29,197,46329,W'lands Civic Ctr,False
+29,205,46331,Blk 511,False
+29,205,46339,Blk 511,False
+29,221,46341,Rosewood,False
+29,221,46349,Rosewood,False
+29,225,46971,Woodgrove Pr Sch,True
+29,225,46979,Woodgrove Pr Sch,True
+29,235,46221,Opp Casablanca,False
+29,235,46229,Opp Casablanca,False
+30,175,46041,GlobalFoundries,False
+30,175,46049,GlobalFoundries,False
+30,206,46031,Opp Kranji Lodge 1,True
+30,206,46039,Opp Kranji Lodge 1,True
+30,253,46021,Aft W'lands Ind Pk D St 2,False
+30,253,46029,Aft W'lands Ind Pk D St 2,False
+31,207,46541,Blk 347,True
+31,207,46549,Blk 347,True
+31,214,46531,Blk 320,False
+31,214,46539,Blk 320,False
+32,215,46521,Opp Marsiling Stn,True
+32,215,46529,Opp Marsiling Stn,True
+32,217,46491,Blk 402,False
+32,217,46499,Blk 402,False
+32,232,46591,Blk 303,False
+33,204,47571,Blk 618,False
+33,204,47579,Blk 618,False
+33,219,47511,Blk 554,False
+33,224,47521,Opp Blk 575,True
+33,224,47529,Opp Blk 575,True
+33,229,47491,Twin Fountains,False
+33,229,47499,Twin Fountains,False
+33,246,47539,Opp Woodgrove Sec Sch,False
+34,211,46651,Blk 550,True
+34,211,46659,Blk 550,True
+34,227,46951,Blk 536A,False
+34,234,46961,Blk 532,False
+34,234,46969,Blk 532,False
+34,237,47501,Opp Blk 583,False
+34,237,47509,Opp Blk 583,False
+34,242,58461,Opp Innova Pr Sch,False
+34,242,58469,Opp Innova Pr Sch,False
+34,256,58431,Blk 567B,False
+34,256,58439,Blk 567B,False
+35,230,46351,Woodhaven,False
+35,230,46359,Woodhaven,False
+35,231,45581,Blk 325,False
+35,231,45589,Blk 325,False
+35,244,46621,Blk 335,True
+35,244,46629,Blk 335,True
+35,251,46611,W'lands Ring Sec Sch,False
+35,251,46619,W'lands Ring Sec Sch,False
+36,249,46381,Aft W'lands Ind Pk D St 1,True
+36,249,46389,Aft W'lands Ind Pk D St 1,True
+37,250,45591,Fuchun CC,False
+37,250,45599,Fuchun CC,False
+37,252,46371,Blk 406,False
+37,252,46379,Blk 406,False
+37,264,46361,Blk 425,True
+37,264,46369,Blk 425,True
+38,259,47721,Blk 568B,False
+38,261,46981,W'lands Sth Stn Exit 2,True
+38,261,46989,W'lands Sth Stn Exit 2,True
+38,263,46991,Blk 589,False
+38,263,46999,Blk 589,False
+39,267,58441,Blk 567A,False
+39,267,58449,Blk 567A,False
+39,274,47731,Opp Christ Ch Sec Sch,False
+39,274,47739,Opp Christ Ch Sec Sch,False
+39,279,47749,W'lands Hosp,True

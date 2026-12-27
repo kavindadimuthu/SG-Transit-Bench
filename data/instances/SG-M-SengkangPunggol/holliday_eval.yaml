@@ -1,0 +1,12 @@
+# Install with: python tools/install_holliday_cfgs.py --holliday-dir <repo>
+# (it writes cfg/eval/sg-m-sengkangpunggol.yaml with the absolute path filled in), then e.g.
+#   python learning/eval_route_generator.py +model.weights=W.pt +eval=sg-m-sengkangpunggol
+csv: true
+n_routes: 73
+min_route_len: 5
+max_route_len: 22
+dataset:
+  type: mumford
+  path: <SG-Transit-Bench>/data/instances/SG-M-SengkangPunggol/mumford
+  city: SGMSengkangPunggol
+  scale_dynamically: false

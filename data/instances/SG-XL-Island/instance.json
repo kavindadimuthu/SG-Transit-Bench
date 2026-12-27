@@ -1,0 +1,219 @@
+{
+  "name": "SG-XL-Island",
+  "file_prefix": "SGXLIsland",
+  "region": {
+    "name": "SG-XL-Island",
+    "type": "all"
+  },
+  "n_nodes": 3025,
+  "n_stops": 5210,
+  "n_links": 6842,
+  "n_links_lta": 4931,
+  "nodes_dropped_disconnected": [],
+  "degree": {
+    "min": 1,
+    "mean": 4.52,
+    "max": 16
+  },
+  "extent_km": {
+    "x": 45.91,
+    "y": 26.99
+  },
+  "demand": {
+    "source": "LTA DataMall passenger volume by origin-destination bus stops, 2026-09",
+    "base_file": "demand/od_hourly.csv.gz",
+    "base_columns": "day_type (weekday | weekend = weekends and public holidays), hour (tap-in hour 0-23), o, d (local indices, o != d), trips_month (total trips in the month)",
+    "boundary_file": "demand/boundary_hourly.csv",
+    "month": "2026-09",
+    "days": {
+      "weekday": 22,
+      "weekend": 8
+    },
+    "windows": "any <day_type>:<start>-<end> in whole hours; predefined periods below (sgtb.od)",
+    "units": {
+      "per_day": "average trips per day of the day type inside the window",
+      "per_hour": "per_day / window length in hours",
+      "month": "total trips in the month inside the window"
+    },
+    "default_window": "weekday_daily",
+    "mumford_demand": {
+      "window": "weekday_daily",
+      "unit": "per_day"
+    },
+    "periods": {
+      "weekday_daily": {
+        "day_type": "weekday",
+        "start": 0,
+        "end": 24,
+        "internal_trips_per_day": 4086920.2,
+        "internal_trips_per_hour": 170288.3,
+        "od_pairs": 310392,
+        "intra_trips_per_day": 0.0,
+        "trips_to_outside_per_day": 0.0,
+        "trips_from_outside_per_day": 0.0,
+        "internal_share_of_trips_touching_region": 1.0,
+        "kept_share_of_trips_touching_region": 1.0
+      },
+      "weekday_night": {
+        "day_type": "weekday",
+        "start": 0,
+        "end": 5,
+        "internal_trips_per_day": 13323.6,
+        "internal_trips_per_hour": 2664.7,
+        "od_pairs": 46759,
+        "intra_trips_per_day": 0.0,
+        "trips_to_outside_per_day": 0.0,
+        "trips_from_outside_per_day": 0.0,
+        "internal_share_of_trips_touching_region": 1.0,
+        "kept_share_of_trips_touching_region": 1.0
+      },
+      "weekday_early": {
+        "day_type": "weekday",
+        "start": 5,
+        "end": 7,
+        "internal_trips_per_day": 275451.8,
+        "internal_trips_per_hour": 137725.9,
+        "od_pairs": 145119,
+        "intra_trips_per_day": 0.0,
+        "trips_to_outside_per_day": 0.0,
+        "trips_from_outside_per_day": 0.0,
+        "internal_share_of_trips_touching_region": 1.0,
+        "kept_share_of_trips_touching_region": 1.0
+      },
+      "weekday_am_peak": {
+        "day_type": "weekday",
+        "start": 7,
+        "end": 9,
+        "internal_trips_per_day": 730076.9,
+        "internal_trips_per_hour": 365038.5,
+        "od_pairs": 215658,
+        "intra_trips_per_day": 0.0,
+        "trips_to_outside_per_day": 0.0,
+        "trips_from_outside_per_day": 0.0,
+        "internal_share_of_trips_touching_region": 1.0,
+        "kept_share_of_trips_touching_region": 1.0
+      },
+      "weekday_interpeak": {
+        "day_type": "weekday",
+        "start": 9,
+        "end": 17,
+        "internal_trips_per_day": 1596702.1,
+        "internal_trips_per_hour": 199587.8,
+        "od_pairs": 279381,
+        "intra_trips_per_day": 0.0,
+        "trips_to_outside_per_day": 0.0,
+        "trips_from_outside_per_day": 0.0,
+        "internal_share_of_trips_touching_region": 1.0,
+        "kept_share_of_trips_touching_region": 1.0
+      },
+      "weekday_pm_peak": {
+        "day_type": "weekday",
+        "start": 17,
+        "end": 19,
+        "internal_trips_per_day": 706241.0,
+        "internal_trips_per_hour": 353120.5,
+        "od_pairs": 242482,
+        "intra_trips_per_day": 0.0,
+        "trips_to_outside_per_day": 0.0,
+        "trips_from_outside_per_day": 0.0,
+        "internal_share_of_trips_touching_region": 1.0,
+        "kept_share_of_trips_touching_region": 1.0
+      },
+      "weekday_evening": {
+        "day_type": "weekday",
+        "start": 19,
+        "end": 24,
+        "internal_trips_per_day": 765124.8,
+        "internal_trips_per_hour": 153025.0,
+        "od_pairs": 239522,
+        "intra_trips_per_day": 0.0,
+        "trips_to_outside_per_day": 0.0,
+        "trips_from_outside_per_day": 0.0,
+        "internal_share_of_trips_touching_region": 1.0,
+        "kept_share_of_trips_touching_region": 1.0
+      },
+      "weekend_daily": {
+        "day_type": "weekend",
+        "start": 0,
+        "end": 24,
+        "internal_trips_per_day": 3315541.5,
+        "internal_trips_per_hour": 138147.6,
+        "od_pairs": 277968,
+        "intra_trips_per_day": 0.0,
+        "trips_to_outside_per_day": 0.0,
+        "trips_from_outside_per_day": 0.0,
+        "internal_share_of_trips_touching_region": 1.0,
+        "kept_share_of_trips_touching_region": 1.0
+      },
+      "weekend_early": {
+        "day_type": "weekend",
+        "start": 0,
+        "end": 8,
+        "internal_trips_per_day": 276836.2,
+        "internal_trips_per_hour": 34604.5,
+        "od_pairs": 148597,
+        "intra_trips_per_day": 0.0,
+        "trips_to_outside_per_day": 0.0,
+        "trips_from_outside_per_day": 0.0,
+        "internal_share_of_trips_touching_region": 1.0,
+        "kept_share_of_trips_touching_region": 1.0
+      },
+      "weekend_day": {
+        "day_type": "weekend",
+        "start": 8,
+        "end": 20,
+        "internal_trips_per_day": 2539065.0,
+        "internal_trips_per_hour": 211588.8,
+        "od_pairs": 266242,
+        "intra_trips_per_day": 0.0,
+        "trips_to_outside_per_day": 0.0,
+        "trips_from_outside_per_day": 0.0,
+        "internal_share_of_trips_touching_region": 1.0,
+        "kept_share_of_trips_touching_region": 1.0
+      },
+      "weekend_evening": {
+        "day_type": "weekend",
+        "start": 20,
+        "end": 24,
+        "internal_trips_per_day": 499640.2,
+        "internal_trips_per_hour": 124910.1,
+        "od_pairs": 178275,
+        "intra_trips_per_day": 0.0,
+        "trips_to_outside_per_day": 0.0,
+        "trips_from_outside_per_day": 0.0,
+        "internal_share_of_trips_touching_region": 1.0,
+        "kept_share_of_trips_touching_region": 1.0
+      }
+    }
+  },
+  "baseline": {
+    "n_routes": 658,
+    "n_service_pieces": 882,
+    "services": 449,
+    "route_len": {
+      "min": 2,
+      "median": 19.0,
+      "max": 98
+    }
+  },
+  "recommended": {
+    "n_routes": 658,
+    "min_route_len": 9,
+    "max_route_len": 98
+  },
+  "evaluation": {
+    "transfer_penalty_s": 300.0,
+    "symmetric_routes": true,
+    "mean_stop_time_s": 0.0
+  },
+  "units": {
+    "coords": "SVY21 / EPSG:3414 metres",
+    "travel_times_txt": "minutes",
+    "links_csv": "seconds, metres",
+    "demand": "see the demand section"
+  },
+  "sources": {
+    "lta": "LTA DataMall bus stops, routes and passenger volume by OD (2026-09)",
+    "osm": "malaysia-singapore-brunei-261222.osm.pbf"
+  }
+}

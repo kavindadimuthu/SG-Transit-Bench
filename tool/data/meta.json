@@ -1,0 +1,315 @@
+{
+  "od": {
+    "month": "2026-09",
+    "days": {
+      "weekday": 22,
+      "weekend": 8
+    },
+    "default_window": "weekday_daily",
+    "units": [
+      "per_day",
+      "per_hour",
+      "month"
+    ],
+    "periods": {
+      "weekday_daily": {
+        "day_type": "weekday",
+        "start": 0,
+        "end": 24
+      },
+      "weekday_night": {
+        "day_type": "weekday",
+        "start": 0,
+        "end": 5
+      },
+      "weekday_early": {
+        "day_type": "weekday",
+        "start": 5,
+        "end": 7
+      },
+      "weekday_am_peak": {
+        "day_type": "weekday",
+        "start": 7,
+        "end": 9
+      },
+      "weekday_interpeak": {
+        "day_type": "weekday",
+        "start": 9,
+        "end": 17
+      },
+      "weekday_pm_peak": {
+        "day_type": "weekday",
+        "start": 17,
+        "end": 19
+      },
+      "weekday_evening": {
+        "day_type": "weekday",
+        "start": 19,
+        "end": 24
+      },
+      "weekend_daily": {
+        "day_type": "weekend",
+        "start": 0,
+        "end": 24
+      },
+      "weekend_early": {
+        "day_type": "weekend",
+        "start": 0,
+        "end": 8
+      },
+      "weekend_day": {
+        "day_type": "weekend",
+        "start": 8,
+        "end": 20
+      },
+      "weekend_evening": {
+        "day_type": "weekend",
+        "start": 20,
+        "end": 24
+      }
+    },
+    "peak_share": 0.75,
+    "chunk_bytes": {
+      "weekday_00": 275200,
+      "weekday_01": 23752,
+      "weekday_02": 310,
+      "weekday_03": 232,
+      "weekday_04": 640,
+      "weekday_05": 284272,
+      "weekday_06": 831022,
+      "weekday_07": 1069036,
+      "weekday_08": 1107394,
+      "weekday_09": 1061926,
+      "weekday_10": 1060870,
+      "weekday_11": 1091782,
+      "weekday_12": 1135138,
+      "weekday_13": 1136782,
+      "weekday_14": 1128826,
+      "weekday_15": 1144888,
+      "weekday_16": 1194352,
+      "weekday_17": 1266364,
+      "weekday_18": 1264792,
+      "weekday_19": 1126930,
+      "weekday_20": 1017142,
+      "weekday_21": 969148,
+      "weekday_22": 866248,
+      "weekday_23": 659482,
+      "weekend_00": 177040,
+      "weekend_01": 13960,
+      "weekend_02": 10,
+      "weekend_04": 88,
+      "weekend_05": 165412,
+      "weekend_06": 508114,
+      "weekend_07": 703606,
+      "weekend_08": 782734,
+      "weekend_09": 793150,
+      "weekend_10": 816568,
+      "weekend_11": 841906,
+      "weekend_12": 874552,
+      "weekend_13": 873040,
+      "weekend_14": 847414,
+      "weekend_15": 857956,
+      "weekend_16": 879172,
+      "weekend_17": 907690,
+      "weekend_18": 883774,
+      "weekend_19": 820762,
+      "weekend_20": 748474,
+      "weekend_21": 698722,
+      "weekend_22": 615220,
+      "weekend_23": 460222,
+      "weekend_03": 4
+    }
+  },
+  "n_nodes": 3025,
+  "n_links": 6842,
+  "n_stops": 5210,
+  "n_services": 802,
+  "transfer_penalty_s": 300.0,
+  "pipeline_stats": {
+    "s01": {
+      "segments": 839312,
+      "nodes": 499583,
+      "km_directed": 20439.044861601964,
+      "by_highway_km": {
+        "busway": 3.3,
+        "living_street": 10.0,
+        "motorway": 387.6,
+        "motorway_link": 286.1,
+        "primary": 1066.2,
+        "primary_link": 121.8,
+        "residential": 5701.6,
+        "secondary": 810.2,
+        "secondary_link": 48.1,
+        "service": 8952.7,
+        "tertiary": 1020.5,
+        "tertiary_link": 27.9,
+        "trunk": 361.4,
+        "trunk_link": 128.1,
+        "unclassified": 1513.6
+      },
+      "segments_dropped_not_in_main_component": 46532
+    },
+    "s02": {
+      "stops": 5210,
+      "nodes": 3025,
+      "opposite_pairs_merged": 2176,
+      "proximity_merges": 9,
+      "nodes_by_size": {
+        "1": 845,
+        "2": 2176,
+        "3": 3,
+        "4": 1
+      },
+      "snap_dist_m": {
+        "50%": 8.4,
+        "75%": 10.8,
+        "max": 492.0
+      },
+      "stops_snap_flagged": 2,
+      "flagged_codes": [
+        "24621",
+        "24629"
+      ]
+    },
+    "s03": {
+      "candidates_delaunay": 8824,
+      "candidates_lta": 4931,
+      "links": 6842,
+      "links_lta": 4931,
+      "links_delaunay_only": 1911,
+      "dropped_detour": 2432,
+      "dropped_circuity": 1611,
+      "bus_time_calibration": {
+        "services_used": 711,
+        "median_ratio_sched_to_free_flow": 2.889675803506588,
+        "fit": "bus_time_s = 2.890 * free_flow_s",
+        "source": "LTA weekday first-bus times, first to last stop of each service",
+        "median_abs_pct_error": 20.82621210211656
+      },
+      "readded_for_connectivity": 0,
+      "links_time_floored": 31,
+      "components": 1,
+      "degree": {
+        "min": 1,
+        "median": 4.0,
+        "max": 16
+      },
+      "link_time_s": {
+        "count": 6842.0,
+        "mean": 134.9,
+        "std": 253.5,
+        "min": 14.4,
+        "25%": 62.3,
+        "50%": 83.8,
+        "75%": 122.0,
+        "max": 3048.3
+      },
+      "asymmetry_ratio_median": 1.200107854903489
+    },
+    "s04": {
+      "total_trips": 116692628,
+      "unmatched_codes": [
+        "07522",
+        "44711",
+        "67689",
+        "67708",
+        "67759",
+        "70372"
+      ],
+      "unmatched_trips": 239064,
+      "intra_node_trips_dropped": 16987,
+      "kept_trips": 116436577,
+      "node_pairs": 319948,
+      "avg_daily_trips": {
+        "weekday": 4086920.227272727,
+        "weekend": 3315541.5
+      },
+      "profile_trips_per_day": {
+        "weekday": [
+          12485.0,
+          640.6,
+          6.0,
+          4.4,
+          187.7,
+          44728.2,
+          230723.5,
+          382516.1,
+          347560.8,
+          217667.1,
+          175586.5,
+          179409.7,
+          199264.6,
+          213837.7,
+          188907.5,
+          195194.0,
+          226835.0,
+          327793.2,
+          378447.8,
+          264936.0,
+          182427.1,
+          153277.6,
+          110370.0,
+          54114.0
+        ],
+        "weekend": [
+          15198.9,
+          660.8,
+          0.1,
+          0.0,
+          11.6,
+          21455.2,
+          91346.6,
+          148163.0,
+          187747.2,
+          199132.4,
+          210652.6,
+          215181.4,
+          224183.0,
+          219034.5,
+          201871.0,
+          199670.4,
+          212345.9,
+          234475.6,
+          230531.0,
+          204240.0,
+          171021.4,
+          150119.1,
+          116252.8,
+          62247.0
+        ]
+      },
+      "peak_hours": {
+        "weekday": [
+          7,
+          8,
+          17,
+          18
+        ],
+        "weekend": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      }
+    }
+  },
+  "quality_counts": {
+    "link_asymmetric": 664,
+    "long_lta_link": 172,
+    "route_sequence_gap": 150,
+    "lta_link_circuitous": 43,
+    "link_time_floored": 31,
+    "dead_end_node": 16,
+    "od_code_not_in_stops": 6,
+    "stop_far_from_road": 2
+  }
+}

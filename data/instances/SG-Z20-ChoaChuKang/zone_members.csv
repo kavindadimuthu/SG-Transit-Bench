@@ -1,0 +1,290 @@
+zone,global_node_id,stop_code,node_name,is_anchor
+0,370,49011,Opp Kim Hock Corp Pte Ltd,False
+0,370,49019,Opp Kim Hock Corp Pte Ltd,False
+0,377,45071,Bef Mandai Rd,False
+0,377,45079,Bef Mandai Rd,False
+0,382,49131,Tan Chiang Bros Marble,False
+0,382,49139,Tan Chiang Bros Marble,False
+0,386,45061,Opp Mandai Est,True
+0,386,45069,Opp Mandai Est,True
+0,389,45171,Sri Arasakesari Sivan Tp,False
+0,389,45179,Sri Arasakesari Sivan Tp,False
+0,412,45051,Da Di Glass,False
+0,412,45059,Da Di Glass,False
+0,416,45161,Eurokars Ctr,False
+0,416,45169,Eurokars Ctr,False
+0,434,45151,Opp Multistates Trading,False
+0,434,45159,Opp Multistates Trading,False
+0,437,45041,Thong Huat Bros Pte Ltd,False
+0,455,45049,Opp Yew Tee Ind Est Blk 1,False
+0,469,45031,Yew Tee Ind Est,False
+0,469,45039,Yew Tee Ind Est,False
+0,528,44989,Gali Batu Ter,False
+1,411,45411,Opp Blk 670,False
+1,418,45401,Blk 681,False
+1,420,45421,Blk 689A,True
+1,432,45439,Blk 691A,False
+2,436,45389,Blk 619,False
+2,440,45399,Regent Gr Condo,False
+2,446,45339,Blk 625,False
+2,457,45321,Yew Tee Stn,True
+2,457,45329,Yew Tee Stn,True
+2,458,45349,Opp Blk 604A,False
+2,467,45351,Blk 634,False
+2,467,45359,Blk 634,False
+2,471,45271,Blk 560,False
+2,471,45279,Blk 560,False
+2,478,45371,Opp Yew Mei Green Condo,False
+2,478,45379,Opp Yew Mei Green Condo,False
+2,488,45491,Bef Choa Chu Kang Nth 5,False
+2,490,45489,Bef Choa Chu Kang Lk,False
+2,491,45021,Heavy Veh Pk,False
+2,491,45029,Heavy Veh Pk,False
+2,517,44999,Bef Yew Tee Flyover,False
+3,486,45261,Blk 551,False
+3,486,45269,Blk 551,False
+3,496,45311,Blk 547,False
+3,496,45319,Blk 547,False
+3,501,45461,Blk 540,False
+3,501,45469,Blk 540,False
+3,502,45361,Opp Blk 765,False
+3,502,45369,Opp Blk 765,False
+3,509,45301,Blk 708,True
+3,509,45309,Blk 708,True
+3,514,45251,Opp Kranji Sec Sch,False
+3,514,45259,Opp Kranji Sec Sch,False
+3,522,45291,Opp Blk 704,False
+3,522,45299,Opp Blk 704,False
+3,562,45241,Opp Blk 511A,False
+3,562,45249,Opp Blk 511A,False
+3,568,44941,Aft Blk 503,False
+3,568,44949,Aft Blk 503,False
+4,567,44951,Blk 638A,False
+4,567,44959,Blk 638A,False
+4,582,44931,Blk 643 CP,False
+4,591,44811,Senja FC,True
+4,591,44819,Senja FC,True
+4,597,44721,Opp Jelapang Stn,False
+4,598,44829,Opp Blk 650,False
+4,600,44861,Blk 636A,False
+4,600,44869,Blk 636A,False
+4,618,44651,Blk 617,False
+4,618,44659,Blk 617,False
+4,619,44801,Opp Blk 628,False
+4,619,44809,Opp Blk 628,False
+4,627,44661,Blk 532,False
+4,627,44669,Blk 532,False
+4,638,44671,Bet Blks 502/503,False
+4,638,44679,Bet Blks 502/503,False
+5,610,44009,Choa Chu Kang Int,True
+6,558,44701,Blk 548B,False
+6,558,44709,Blk 548B,False
+6,572,44831,Blk 519,False
+6,572,44839,Blk 519,False
+6,573,44691,Blk 485,True
+6,573,44699,Blk 485,True
+6,593,44611,Blk 516,False
+6,593,44619,Blk 516,False
+6,617,44911,Blk 450,False
+6,617,44919,Blk 450,False
+6,626,44771,Fajar Stn,False
+6,626,44779,Fajar Stn,False
+6,652,44921,Opp Greenridge Sec Sch,False
+6,652,44929,Opp Greenridge Sec Sch,False
+6,661,44601,Blk 413,False
+6,661,44609,Blk 413,False
+6,673,44341,Bet Blks 443A/443B,False
+6,673,44349,Bet Blks 443A/443B,False
+7,585,44541,Northvale Condo,False
+7,585,44549,Northvale Condo,False
+7,623,45231,Blk 432,False
+7,623,45239,Blk 432,False
+7,624,44531,Lot 1/Choa Chu Kang Stn,True
+7,624,44539,Lot 1/Choa Chu Kang Stn,True
+7,642,44491,Bet Blks 416/417,False
+7,642,44499,Bet Blks 416/417,False
+7,651,44461,Blk 352,False
+7,651,44469,Blk 352,False
+7,664,44481,Blk 223,False
+7,664,44489,Blk 223,False
+7,679,44521,Blk 280,False
+7,679,44529,Blk 280,False
+7,685,44451,Bef South View Stn,False
+7,685,44459,Bef South View Stn,False
+8,645,44391,Opp Blk 210,False
+8,645,44399,Opp Blk 210,False
+8,665,44291,Opp CCK Polyclinic,True
+8,665,44299,Opp CCK Polyclinic,True
+8,675,44281,Blk 8,False
+8,675,44289,Blk 8,False
+8,680,44111,Opp Blk 203,False
+8,680,44119,Opp Blk 203,False
+8,686,44471,Blk 234,False
+8,686,44479,Blk 234,False
+8,702,44439,Blk 9,False
+8,742,44421,Blk 25,False
+9,659,44969,Aft Teck Whye Walk,False
+9,720,44271,Bet Blks 13/14,False
+9,720,44279,Bet Blks 13/14,False
+9,734,44411,Blk 108,False
+9,744,44141,Phoenix Stn,True
+9,744,44149,Phoenix Stn,True
+9,780,44131,Blk 26,False
+9,780,44139,Blk 26,False
+10,536,45011,Aft Yew Tee Flyover,False
+10,571,45019,Aft Yew Tee Flyover,False
+10,576,44061,Bef Yew Tee Flyover,False
+10,605,43991,Opp Blk 635A,False
+10,607,44069,Blk 634 CP,False
+10,625,44051,Blk 632 CP,False
+10,625,44059,Blk 632 CP,False
+10,639,44791,West View Pr Sch,False
+10,639,44799,West View Pr Sch,False
+10,662,44641,Blk 602,False
+10,662,44649,Blk 602,False
+10,676,44041,Junction 10,False
+10,676,44049,Junction 10,False
+10,678,44241,Opp Lompang Rd,False
+10,678,44249,Opp Lompang Rd,False
+10,691,44251,Blk 183,True
+10,691,44259,Blk 183,True
+10,691,44909,Blk 183,True
+10,701,44631,Bt Panjang Plaza,False
+10,701,44639,Bt Panjang Plaza,False
+10,724,44191,Opp Blk 171,False
+10,724,44199,Opp Blk 171,False
+10,726,44731,Opp Blk 180,False
+10,726,44739,Opp Blk 180,False
+10,738,44021,Bt Panjang Stn Exit A/LRT,False
+10,738,44029,Bt Panjang Stn Exit A/LRT,False
+10,760,44859,Opp Bt Panjang Stn,False
+10,789,44019,The Linear,False
+10,838,44011,Opp The Linear,False
+10,890,43111,Min of Defence,False
+10,890,43119,Min of Defence,False
+10,931,43721,MINDEF Pass Office,False
+10,938,43109,Cashew Stn,False
+10,970,43719,MINDEF Pick-Up/Drop-Off,False
+10,978,43091,Assumption Eng Sch,False
+10,978,43099,Assumption Eng Sch,False
+10,1011,43081,Opp St. Joseph's Ch (Bt Timah),False
+10,1011,43089,Opp St. Joseph's Ch (Bt Timah),False
+10,1051,43151,HillV2,False
+10,1051,43159,HillV2,False
+11,747,45009,Bt Panjang Int,True
+11,754,44031,Aft Bt Panjang Stn,False
+12,677,44501,Blk 426,False
+12,677,44509,Blk 426,False
+12,704,44511,Blk 289,False
+12,704,44519,Blk 289,False
+12,722,44621,Opp Concord Pr Sch,True
+12,722,44629,Opp Concord Pr Sch,True
+12,748,44689,Sunshine Pl,False
+12,768,30081,Aft Hai Inn See Tp,False
+12,768,30089,Aft Hai Inn See Tp,False
+12,784,44071,Opp Blk 464,False
+12,784,44079,Opp Blk 464,False
+12,796,44551,Opp Blk 486,False
+12,796,44559,Opp Blk 486,False
+12,863,30101,Blk 485B,False
+12,863,30109,Blk 485B,False
+13,684,44331,Blk 442D,False
+13,684,44339,Blk 442D,False
+13,695,44321,Bangkit Stn,False
+13,695,44329,Bangkit Stn,False
+13,727,44231,Zhenghua Pr Sch,False
+13,727,44239,Zhenghua Pr Sch,False
+13,766,44201,Aft Petir Stn,False
+13,766,44209,Aft Petir Stn,False
+13,790,44221,Bef Pending Stn,True
+13,790,44229,Bef Pending Stn,True
+13,801,44211,Blk 127,False
+13,801,44219,Blk 127,False
+13,877,43131,Bt Panjang Pr Sch,False
+13,877,43139,Bt Panjang Pr Sch,False
+13,919,43121,Aft Cashew Terr,False
+13,919,43129,Aft Cashew Terr,False
+14,706,30091,Opp Chengtai Nursery,False
+14,706,30099,Opp Chengtai Nursery,False
+14,834,30041,Opp Home Team Acad,False
+14,839,30051,Opp Track 14,False
+14,839,30059,Opp Track 14,False
+14,846,30049,Home Team Acad,True
+15,718,44441,Blk 239,False
+15,718,44449,Blk 239,False
+15,761,44121,Blk 113,True
+15,761,44129,Blk 113,True
+15,769,44101,Aft Hong San Terr,False
+15,769,44109,Aft Hong San Terr,False
+15,811,44881,Opp Blk 816A,False
+15,811,44889,Opp Blk 816A,False
+15,851,44891,Opp APSN,False
+15,851,44899,Opp APSN,False
+15,856,44151,Opp Bt Batok Fire Stn,False
+15,856,44159,Opp Bt Batok Fire Stn,False
+15,933,44161,Aft Bt Batok West Ave 5,False
+15,933,44169,Aft Bt Batok West Ave 5,False
+16,737,44571,Aft Blk 272,False
+16,737,44579,Aft Blk 272,False
+16,749,44561,Blk 295,False
+16,749,44569,Blk 295,False
+16,752,45451,Blk 293,False
+16,785,44081,Opp Blk 296A,False
+16,785,44089,Opp Blk 296A,False
+16,791,44091,Choa Chu Kang Mkt,True
+16,791,44099,Choa Chu Kang Mkt,True
+16,814,44591,Blk 490B,False
+16,814,44599,Blk 490B,False
+16,820,44581,Blk 489A,False
+16,820,44589,Blk 489A,False
+16,844,44181,Blk 802B,False
+16,844,44189,Blk 802B,False
+16,850,44871,Opp Blk 810 CP,False
+16,850,44879,Opp Blk 810 CP,False
+16,887,30119,Aft Choa Chu Kang Ave 6,False
+16,896,30111,Blk 804B,False
+16,909,30121,Blk 805D,False
+16,909,30129,Blk 805D,False
+17,992,44171,Bef Bt Batok West Ave 5,False
+17,992,44179,Bef Bt Batok West Ave 5,False
+17,997,43521,Bt Batok Driving Ctr,False
+17,997,43529,Bt Batok Driving Ctr,False
+17,1029,43661,Blk 406,False
+17,1029,43669,Blk 406,False
+17,1030,43641,Opp HomeTeamNS,False
+17,1030,43649,Opp HomeTeamNS,False
+17,1031,43831,Blk 334,False
+17,1031,43839,Blk 334,False
+17,1056,43659,St. Anthony's Pr Sch,False
+17,1064,43491,Blk 331,True
+17,1064,43499,Blk 331,True
+17,1086,43841,Blk 324,False
+17,1090,43681,Bt Batok Hme for the Aged,False
+17,1126,43481,Blk 315,False
+17,1126,43489,Blk 315,False
+17,1165,43471,Blk 306,False
+17,1165,43479,Blk 306,False
+18,1034,43671,Opp Dunearn Sec Sch,False
+18,1034,43679,Opp Dunearn Sec Sch,False
+18,1072,41009,Tengah Int,False
+18,1085,40441,Blk 238,False
+18,1085,40449,Blk 238,False
+18,1089,40461,Blk 308A,False
+18,1089,40469,Blk 308A,False
+18,1093,43771,Opp Blk 433B,False
+18,1093,43779,Opp Blk 433B,False
+18,1096,40451,Blk 306B,False
+18,1096,40459,Blk 306B,False
+18,1119,43799,Blk 432A,False
+18,1133,43551,Opp Blk 435A,False
+18,1133,43559,Opp Blk 435A,False
+18,1134,40471,Blk 126A,False
+18,1134,40479,Blk 126A,False
+18,1144,43781,Opp Blk 437A,True
+18,1144,43789,Opp Blk 437A,True
+18,1164,40371,Opp Blk 465A,False
+18,1164,40379,Opp Blk 465A,False
+19,1076,43581,Blk 347,False
+19,1076,43589,Blk 347,False
+19,1145,43571,Opp Bt Gombak Stn,True
+19,1145,43579,Opp Bt Gombak Stn,True

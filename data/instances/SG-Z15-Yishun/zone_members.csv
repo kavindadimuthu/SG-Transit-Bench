@@ -1,0 +1,235 @@
+zone,global_node_id,stop_code,node_name,is_anchor
+0,34,58201,Aft Queen's Ave,False
+0,34,58209,Aft Queen's Ave,False
+0,35,58071,Bef Jln Basong,False
+0,35,58079,Bef Jln Basong,False
+0,44,58061,Blk 101A,False
+0,44,58069,Blk 101A,False
+0,46,58491,Opp Blk 507A,False
+0,46,58499,Opp Blk 507A,False
+0,53,58051,Opp Blk 592C,False
+0,53,58059,Opp Blk 592C,False
+0,56,58501,Blk 592A,False
+0,56,58509,Blk 592A,False
+0,60,58511,Blk 104C,True
+0,60,58519,Blk 104C,True
+0,64,58041,Blk 590C,False
+0,64,58049,Blk 590C,False
+0,70,58521,Blk 106A,False
+0,70,58529,Blk 106A,False
+0,71,58601,Blk 108A,False
+0,71,58609,Blk 108A,False
+0,89,58621,Blk 126 CP,False
+1,52,58111,Blk 351 CP,False
+1,52,58119,Blk 351 CP,False
+1,62,58331,Blk 589D,False
+1,62,58339,Blk 589D,False
+1,63,58211,Opp Sembawang Stn,True
+1,63,58219,Opp Sembawang Stn,True
+1,65,58221,Blk 358A CP,False
+1,65,58229,Blk 358A CP,False
+1,68,58151,Bef Sembawang Stn,False
+1,68,58159,Bef Sembawang Stn,False
+1,74,58251,Opp Sun Plaza,False
+1,74,58259,Opp Sun Plaza,False
+2,78,58261,Opp Visionaire,False
+2,78,58269,Opp Visionaire,False
+2,86,58611,Blk 115C,False
+2,86,58619,Blk 115C,False
+2,94,58531,Blk 129A,False
+2,94,58539,Blk 129A,False
+2,118,58541,Opp Canberra Stn,True
+2,118,58549,Opp Canberra Stn,True
+2,141,59521,Opp Yishun Emerald,False
+2,141,59529,Opp Yishun Emerald,False
+3,76,58009,Sembawang Int,True
+3,77,58241,Sembawang Int/Opp Blk 315,False
+3,77,58249,Sembawang Int/Opp Blk 315,False
+3,81,58101,Opp Blk 311,False
+3,81,58109,Opp Blk 311,False
+3,84,58031,Bef Canberra Dr,False
+3,84,58039,Bef Canberra Dr,False
+3,91,58291,Blk 328,False
+3,91,58299,Blk 328,False
+3,98,58281,Sembawang Sec Sch,False
+3,98,58289,Sembawang Sec Sch,False
+3,102,58371,Bet Blks 325/326,False
+3,102,58379,Bet Blks 325/326,False
+3,104,58391,Blk 303,False
+3,104,58399,Blk 303,False
+3,110,58581,Bef Gambas Cres,False
+3,110,58589,Bef Gambas Cres,False
+3,113,58021,The Nautical,False
+3,113,58029,The Nautical,False
+3,126,58571,Bef Sembawang Ave,False
+3,126,58579,Bef Sembawang Ave,False
+3,131,58011,Aft Sembawang Shop Ctr,False
+3,131,58019,Aft Sembawang Shop Ctr,False
+3,161,57131,Aft Jln Kemuning,False
+3,161,57139,Aft Jln Kemuning,False
+4,138,59211,Blk 289,False
+4,138,59219,Blk 289,False
+4,151,59221,Opp Yishun Ind Pk A,False
+4,151,59229,Opp Yishun Ind Pk A,False
+4,164,59261,Blk 174,False
+4,164,59269,Blk 174,False
+4,171,59251,Opp Darul Makmur Mque,False
+4,171,59259,Opp Darul Makmur Mque,False
+4,179,59271,Blk 118,False
+4,179,59279,Blk 118,False
+4,184,59231,Blk 227,True
+4,184,59239,Blk 227,True
+4,200,59101,Opp Yishun Pr Sch,False
+4,200,59109,Opp Yishun Pr Sch,False
+5,155,59201,Opp Chongfu Pr Sch,False
+5,155,59209,Opp Chongfu Pr Sch,False
+5,181,59191,Blk 250,False
+5,181,59199,Blk 250,False
+5,198,59621,Bet Blks 318A/318B,False
+5,198,59629,Bet Blks 318A/318B,False
+5,199,59241,Blk 236,False
+5,199,59249,Blk 236,False
+5,201,59181,Opp Blk 245,True
+5,201,59189,Opp Blk 245,True
+5,216,59171,Blk 241,False
+5,216,59179,Blk 241,False
+5,218,59381,Opp Blk 314,False
+5,218,59389,Opp Blk 314,False
+6,212,59091,Blk 154,False
+6,212,59099,Blk 154,False
+6,233,59159,Opp Yishun Stn Exit B,False
+6,236,59141,Blk 145,False
+6,236,59149,Blk 145,False
+6,238,59161,Bet Blks 201/202,False
+6,238,59169,Bet Blks 201/202,False
+6,247,59072,Yishun Stn,True
+6,247,59079,Yishun Stn,True
+6,260,59671,Bef Yishun Stn,False
+7,258,59009,Yishun Int,True
+8,193,59121,Opp Blk 121,False
+8,193,59129,Opp Blk 121,False
+8,203,57121,Blk 114,False
+8,203,57129,Blk 114,False
+8,223,59131,Aft Chong Pang CC,False
+8,223,59139,Aft Chong Pang CC,False
+8,228,57111,Blk 101,False
+8,228,57119,Blk 101,False
+8,239,59111,Opp Blk 701A,True
+8,239,59119,Opp Blk 701A,True
+8,257,59301,Jiemin Pr Sch,False
+8,257,59309,Jiemin Pr Sch,False
+8,265,57081,Blk 713,False
+8,265,57089,Blk 713,False
+8,268,59511,Yishun Sec Sch,False
+8,277,59311,Blk 729,False
+8,277,59319,Blk 729,False
+8,284,59551,Blk 722,False
+8,284,59559,Blk 722,False
+8,287,57071,Opp Khatib Camp,False
+8,287,57079,Opp Khatib Camp,False
+8,314,57061,Dieppe Barracks,False
+8,314,57069,Dieppe Barracks,False
+9,209,59821,Blk 334B,False
+9,209,59829,Blk 334B,False
+9,222,59801,Blk 382C,False
+9,222,59809,Blk 382C,False
+9,226,59641,Bet Blks 333C/333D,False
+9,226,59649,Bet Blks 333C/333D,False
+9,245,59601,Blk 391,True
+9,245,59609,Blk 391,True
+9,266,59811,Blk 477B,False
+9,266,59819,Blk 477B,False
+9,271,68171,Opp Blk 475A,False
+9,271,68179,Opp Blk 475A,False
+9,273,59591,Bet Blks 405/406,False
+9,273,59599,Bet Blks 405/406,False
+9,282,59791,Blk 471A,False
+9,282,59799,Blk 471A,False
+9,289,59771,Blk 469B,False
+9,289,59779,Blk 469B,False
+9,300,59781,Aft Yishun Ave 6,False
+9,300,59789,Aft Yishun Ave 6,False
+10,240,59391,Opp Blk 367,False
+10,240,59399,Opp Blk 367,False
+10,272,59401,Evangel Family Ch,False
+10,272,59409,Evangel Family Ch,False
+10,283,59411,Blk 413,True
+10,283,59419,Blk 413,True
+10,295,59461,Opp Blk 419,False
+10,295,59469,Opp Blk 419,False
+10,297,59631,Bet Blks 445/449,False
+10,297,59639,Bet Blks 445/449,False
+11,255,59351,Opp Blk 322,False
+11,255,59359,Opp Blk 322,False
+11,269,59651,Blk 348B,False
+11,278,59451,Bet Blks 349/350,False
+11,278,59459,Bet Blks 349/350,False
+11,280,59701,Opp SAFRA Yishun,False
+11,280,59709,Opp SAFRA Yishun,False
+11,293,59341,Opp Khoo Teck Puat Hosp,True
+11,293,59349,Opp Khoo Teck Puat Hosp,True
+11,302,59281,Blk 654,False
+11,302,59289,Blk 654,False
+12,254,59073,Opp Yishun Stn,True
+12,276,59661,Blk 932,False
+12,276,59669,Blk 932,False
+12,281,59061,Opp Blk 757,False
+12,281,59069,Opp Blk 757,False
+12,288,58991,Blk 936 CP,False
+12,288,58999,Blk 936 CP,False
+12,291,59081,Opp Blk 774,False
+12,291,59089,Opp Blk 774,False
+12,294,59611,Yishun Community Hosp,False
+12,294,59619,Yishun Community Hosp,False
+12,296,59541,Sree Maha Mariamman Tp,False
+12,296,59549,Sree Maha Mariamman Tp,False
+12,301,59331,Blk 773,False
+12,301,59339,Blk 773,False
+12,303,59369,Blk 647,False
+13,306,59471,Blk 430B,False
+13,306,59479,Blk 430B,False
+13,307,59571,Blk 456,False
+13,307,59579,Blk 456,False
+13,313,59379,Opp Chung Cheng High Sch,False
+13,316,59581,Blk 432C,False
+13,316,59589,Blk 432C,False
+13,317,59291,Blk 666,False
+13,317,59299,Blk 666,False
+13,320,59761,Blk 504C,False
+13,323,59711,Opp Blk 672C,True
+13,323,59719,Opp Blk 672C,True
+13,324,59431,Blk 630,False
+13,324,59439,Blk 630,False
+13,327,59751,Opp The Shaughnessy,False
+13,327,59759,Opp The Shaughnessy,False
+13,337,59441,Opp Naval Base Pr Sch,False
+13,337,59449,Opp Naval Base Pr Sch,False
+13,338,59481,Blk 873,False
+13,341,59741,Opp Orchid Country Club,False
+13,341,59749,Opp Orchid Country Club,False
+13,347,59731,Blk 512A,False
+13,347,59739,Blk 512A,False
+13,352,59499,Orchid Pk Condo,False
+13,355,59501,Blk 871,False
+13,355,59509,Blk 871,False
+14,308,59051,Blk 608,False
+14,308,59059,Blk 608,False
+14,310,59321,Blk 794,False
+14,310,59329,Blk 794,False
+14,319,59561,Khatib Stn Exit D,False
+14,319,59569,Khatib Stn Exit D,False
+14,325,59421,Blk 624,False
+14,325,59429,Blk 624,False
+14,331,59041,Opp Khatib Stn Exit A,True
+14,331,59049,Opp Khatib Stn Exit A,True
+14,343,57051,Aft Sembawang Air Base,False
+14,343,57059,Aft Sembawang Air Base,False
+14,354,59031,Yishun Sports Hall,False
+14,354,59039,Yishun Sports Hall,False
+14,362,59721,Opp Blk 816,False
+14,362,59729,Opp Blk 816,False
+14,365,57041,Nee Soon Camp,False
+14,365,57049,Nee Soon Camp,False
+14,378,59021,Aft Yishun Ave 1,False
+14,378,59029,Aft Yishun Ave 1,False
+14,407,59019,Aft Sg Seletar Bridge,False

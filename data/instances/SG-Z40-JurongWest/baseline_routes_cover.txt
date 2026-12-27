@@ -1,0 +1,8 @@
+# Few LTA routes (connected greedy cover of baseline_routes.txt) serving all 40 zones: 7 routes; route ids [5, 17, 18, 19, 29, 36, 39]
+21 22 20 30 27 29 25
+10 7 0 2 3 18 25
+25 18 3 2 0 1
+25 29 24 12 13 16 26 28 31 32 36 37
+38 35 30 27 20 14 9 11 19 29 24 13 12
+39 37 31 33 24 29 25
+17 8 4 5 6 13 12 18 15 9 20 23 30 34

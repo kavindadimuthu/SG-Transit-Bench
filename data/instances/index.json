@@ -1,0 +1,431 @@
+[
+  {
+    "name": "SG-Z15-ChoaChuKang",
+    "n_nodes": 15,
+    "n_links": 25,
+    "region": {
+      "type": "circle",
+      "lat": 1.384,
+      "lon": 103.747,
+      "radius_km": 3.0,
+      "zones": 15
+    },
+    "recommended": {
+      "n_routes": 24,
+      "min_route_len": 3,
+      "max_route_len": 7
+    },
+    "kind": "zonal"
+  },
+  {
+    "name": "SG-Z15-JurongWest",
+    "n_nodes": 15,
+    "n_links": 30,
+    "region": {
+      "type": "circle",
+      "lat": 1.344,
+      "lon": 103.706,
+      "radius_km": 3.0,
+      "zones": 15
+    },
+    "recommended": {
+      "n_routes": 22,
+      "min_route_len": 3,
+      "max_route_len": 7
+    },
+    "kind": "zonal"
+  },
+  {
+    "name": "SG-Z15-Woodlands",
+    "n_nodes": 15,
+    "n_links": 28,
+    "region": {
+      "type": "circle",
+      "lat": 1.437,
+      "lon": 103.7865,
+      "radius_km": 3.0,
+      "zones": 15
+    },
+    "recommended": {
+      "n_routes": 18,
+      "min_route_len": 3,
+      "max_route_len": 6
+    },
+    "kind": "zonal"
+  },
+  {
+    "name": "SG-Z15-Yishun",
+    "n_nodes": 15,
+    "n_links": 33,
+    "region": {
+      "type": "circle",
+      "lat": 1.429,
+      "lon": 103.8355,
+      "radius_km": 3.0,
+      "zones": 15
+    },
+    "recommended": {
+      "n_routes": 26,
+      "min_route_len": 4,
+      "max_route_len": 10
+    },
+    "kind": "zonal"
+  },
+  {
+    "name": "SG-Z20-ChoaChuKang",
+    "n_nodes": 20,
+    "n_links": 37,
+    "region": {
+      "type": "circle",
+      "lat": 1.384,
+      "lon": 103.747,
+      "radius_km": 3.0,
+      "zones": 20
+    },
+    "recommended": {
+      "n_routes": 34,
+      "min_route_len": 3,
+      "max_route_len": 9
+    },
+    "kind": "zonal"
+  },
+  {
+    "name": "SG-Z20-JurongWest",
+    "n_nodes": 20,
+    "n_links": 40,
+    "region": {
+      "type": "circle",
+      "lat": 1.344,
+      "lon": 103.706,
+      "radius_km": 3.0,
+      "zones": 20
+    },
+    "recommended": {
+      "n_routes": 27,
+      "min_route_len": 2,
+      "max_route_len": 9
+    },
+    "kind": "zonal"
+  },
+  {
+    "name": "SG-Z20-Woodlands",
+    "n_nodes": 20,
+    "n_links": 38,
+    "region": {
+      "type": "circle",
+      "lat": 1.437,
+      "lon": 103.7865,
+      "radius_km": 3.0,
+      "zones": 20
+    },
+    "recommended": {
+      "n_routes": 21,
+      "min_route_len": 4,
+      "max_route_len": 8
+    },
+    "kind": "zonal"
+  },
+  {
+    "name": "SG-Z20-Yishun",
+    "n_nodes": 20,
+    "n_links": 42,
+    "region": {
+      "type": "circle",
+      "lat": 1.429,
+      "lon": 103.8355,
+      "radius_km": 3.0,
+      "zones": 20
+    },
+    "recommended": {
+      "n_routes": 29,
+      "min_route_len": 4,
+      "max_route_len": 11
+    },
+    "kind": "zonal"
+  },
+  {
+    "name": "SG-Z40-ChoaChuKang",
+    "n_nodes": 40,
+    "n_links": 79,
+    "region": {
+      "type": "circle",
+      "lat": 1.384,
+      "lon": 103.747,
+      "radius_km": 3.0,
+      "zones": 40
+    },
+    "recommended": {
+      "n_routes": 50,
+      "min_route_len": 3,
+      "max_route_len": 14
+    },
+    "kind": "zonal"
+  },
+  {
+    "name": "SG-Z40-JurongWest",
+    "n_nodes": 40,
+    "n_links": 90,
+    "region": {
+      "type": "circle",
+      "lat": 1.344,
+      "lon": 103.706,
+      "radius_km": 3.0,
+      "zones": 40
+    },
+    "recommended": {
+      "n_routes": 40,
+      "min_route_len": 3,
+      "max_route_len": 14
+    },
+    "kind": "zonal"
+  },
+  {
+    "name": "SG-Z40-Woodlands",
+    "n_nodes": 40,
+    "n_links": 90,
+    "region": {
+      "type": "circle",
+      "lat": 1.437,
+      "lon": 103.7865,
+      "radius_km": 3.0,
+      "zones": 40
+    },
+    "recommended": {
+      "n_routes": 39,
+      "min_route_len": 3,
+      "max_route_len": 11
+    },
+    "kind": "zonal"
+  },
+  {
+    "name": "SG-Z40-Yishun",
+    "n_nodes": 40,
+    "n_links": 79,
+    "region": {
+      "type": "circle",
+      "lat": 1.429,
+      "lon": 103.8355,
+      "radius_km": 3.0,
+      "zones": 40
+    },
+    "recommended": {
+      "n_routes": 42,
+      "min_route_len": 4,
+      "max_route_len": 18
+    },
+    "kind": "zonal"
+  },
+  {
+    "name": "SG-S-JurongWest",
+    "n_nodes": 71,
+    "n_links": 154,
+    "region": {
+      "name": "SG-S-JurongWest",
+      "type": "circle",
+      "lat": 1.344,
+      "lon": 103.706,
+      "radius_km": 1.5
+    },
+    "recommended": {
+      "n_routes": 34,
+      "min_route_len": 4,
+      "max_route_len": 19
+    },
+    "kind": "stops"
+  },
+  {
+    "name": "SG-S-Tampines",
+    "n_nodes": 71,
+    "n_links": 161,
+    "region": {
+      "name": "SG-S-Tampines",
+      "type": "circle",
+      "lat": 1.354,
+      "lon": 103.944,
+      "radius_km": 1.5
+    },
+    "recommended": {
+      "n_routes": 35,
+      "min_route_len": 5,
+      "max_route_len": 15
+    },
+    "kind": "stops"
+  },
+  {
+    "name": "SG-S-Woodlands",
+    "n_nodes": 71,
+    "n_links": 147,
+    "region": {
+      "name": "SG-S-Woodlands",
+      "type": "circle",
+      "lat": 1.437,
+      "lon": 103.7865,
+      "radius_km": 1.5
+    },
+    "recommended": {
+      "n_routes": 28,
+      "min_route_len": 3,
+      "max_route_len": 13
+    },
+    "kind": "stops"
+  },
+  {
+    "name": "SG-S-Yishun",
+    "n_nodes": 68,
+    "n_links": 155,
+    "region": {
+      "name": "SG-S-Yishun",
+      "type": "circle",
+      "lat": 1.429,
+      "lon": 103.8355,
+      "radius_km": 1.5
+    },
+    "recommended": {
+      "n_routes": 41,
+      "min_route_len": 5,
+      "max_route_len": 21
+    },
+    "kind": "stops"
+  },
+  {
+    "name": "SG-M-Bedok",
+    "n_nodes": 206,
+    "n_links": 430,
+    "region": {
+      "name": "SG-M-Bedok",
+      "type": "circle",
+      "lat": 1.3245,
+      "lon": 103.93,
+      "radius_km": 3.0
+    },
+    "recommended": {
+      "n_routes": 82,
+      "min_route_len": 5,
+      "max_route_len": 30
+    },
+    "kind": "stops"
+  },
+  {
+    "name": "SG-M-JurongWest",
+    "n_nodes": 186,
+    "n_links": 389,
+    "region": {
+      "name": "SG-M-JurongWest",
+      "type": "circle",
+      "lat": 1.344,
+      "lon": 103.706,
+      "radius_km": 3.0
+    },
+    "recommended": {
+      "n_routes": 57,
+      "min_route_len": 5,
+      "max_route_len": 31
+    },
+    "kind": "stops"
+  },
+  {
+    "name": "SG-M-SengkangPunggol",
+    "n_nodes": 168,
+    "n_links": 405,
+    "region": {
+      "name": "SG-M-SengkangPunggol",
+      "type": "circle",
+      "lat": 1.398,
+      "lon": 103.9,
+      "radius_km": 3.0
+    },
+    "recommended": {
+      "n_routes": 73,
+      "min_route_len": 5,
+      "max_route_len": 22
+    },
+    "kind": "stops"
+  },
+  {
+    "name": "SG-M-Yishun",
+    "n_nodes": 124,
+    "n_links": 274,
+    "region": {
+      "name": "SG-M-Yishun",
+      "type": "circle",
+      "lat": 1.429,
+      "lon": 103.8355,
+      "radius_km": 3.0
+    },
+    "recommended": {
+      "n_routes": 53,
+      "min_route_len": 5,
+      "max_route_len": 29
+    },
+    "kind": "stops"
+  },
+  {
+    "name": "SG-L-CBD",
+    "n_nodes": 448,
+    "n_links": 1084,
+    "region": {
+      "name": "SG-L-CBD",
+      "type": "circle",
+      "lat": 1.286,
+      "lon": 103.85,
+      "radius_km": 5.0
+    },
+    "recommended": {
+      "n_routes": 135,
+      "min_route_len": 5,
+      "max_route_len": 49
+    },
+    "kind": "stops"
+  },
+  {
+    "name": "SG-L-Tampines",
+    "n_nodes": 410,
+    "n_links": 858,
+    "region": {
+      "name": "SG-L-Tampines",
+      "type": "circle",
+      "lat": 1.354,
+      "lon": 103.944,
+      "radius_km": 5.0
+    },
+    "recommended": {
+      "n_routes": 123,
+      "min_route_len": 7,
+      "max_route_len": 38
+    },
+    "kind": "stops"
+  },
+  {
+    "name": "SG-L-ToaPayoh",
+    "n_nodes": 378,
+    "n_links": 855,
+    "region": {
+      "name": "SG-L-ToaPayoh",
+      "type": "circle",
+      "lat": 1.3327,
+      "lon": 103.8471,
+      "radius_km": 4.0
+    },
+    "recommended": {
+      "n_routes": 144,
+      "min_route_len": 4,
+      "max_route_len": 33
+    },
+    "kind": "stops"
+  },
+  {
+    "name": "SG-XL-Island",
+    "n_nodes": 3025,
+    "n_links": 6842,
+    "region": {
+      "name": "SG-XL-Island",
+      "type": "all"
+    },
+    "recommended": {
+      "n_routes": 658,
+      "min_route_len": 9,
+      "max_route_len": 98
+    },
+    "kind": "stops"
+  }
+]

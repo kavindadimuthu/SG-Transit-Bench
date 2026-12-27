@@ -1,0 +1,15 @@
+0.0000 5.3854 4.8556 inf inf 5.0037 inf inf inf inf inf inf inf inf inf
+5.3854 0.0000 inf inf 7.2678 inf inf inf inf inf inf inf inf inf inf
+4.8556 inf 0.0000 inf inf 4.3327 5.1834 inf inf inf inf inf inf inf inf
+inf inf inf 0.0000 inf inf inf inf 2.5335 inf inf inf inf inf inf
+inf 7.2678 inf inf 0.0000 inf inf 2.5107 2.3049 inf inf inf inf inf inf
+5.0037 inf 4.3327 inf inf 0.0000 3.0135 7.8228 inf inf 7.8207 inf inf inf 6.9234
+inf inf 5.1834 inf inf 3.0135 0.0000 inf inf inf 8.0562 3.4416 5.5042 inf 7.1166
+inf inf inf inf 2.5107 7.8228 inf 0.0000 inf 7.8267 8.5983 inf inf 6.5195 7.9504
+inf inf inf 2.5335 2.3049 inf inf inf 0.0000 inf inf inf inf 5.7698 inf
+inf inf inf inf inf inf inf 7.8267 inf 0.0000 inf inf inf 8.0623 inf
+inf inf inf inf inf 7.8207 8.0562 8.5983 inf inf 0.0000 inf inf 8.8339 8.6893
+inf inf inf inf inf inf 3.4416 inf inf inf inf 0.0000 2.8740 inf inf
+inf inf inf inf inf inf 5.5042 inf inf inf inf 2.8740 0.0000 inf 3.1748
+inf inf inf inf inf inf inf 6.5195 5.7698 8.0623 8.8339 inf inf 0.0000 8.9878
+inf inf inf inf inf 6.9234 7.1166 7.9504 inf inf 8.6893 inf 3.1748 8.9878 0.0000

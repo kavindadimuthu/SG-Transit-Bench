@@ -1,0 +1,2 @@
+data/instances/SG-XL-Island/mumford/*.txt filter=lfs diff=lfs merge=lfs -text
+data/instances/SG-XL-Island/demand/od_hourly.csv.gz filter=lfs diff=lfs merge=lfs -text

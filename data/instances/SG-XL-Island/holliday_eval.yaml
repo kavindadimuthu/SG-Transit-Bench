@@ -1,0 +1,12 @@
+# Install with: python tools/install_holliday_cfgs.py --holliday-dir <repo>
+# (it writes cfg/eval/sg-xl-island.yaml with the absolute path filled in), then e.g.
+#   python learning/eval_route_generator.py +model.weights=W.pt +eval=sg-xl-island
+csv: true
+n_routes: 658
+min_route_len: 9
+max_route_len: 98
+dataset:
+  type: mumford
+  path: <SG-Transit-Bench>/data/instances/SG-XL-Island/mumford
+  city: SGXLIsland
+  scale_dynamically: false

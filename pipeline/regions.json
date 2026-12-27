@@ -1,0 +1,219 @@
+{
+  "_comment": "Benchmark instances. type=circle: centre lat/lon + radius_km. type=all: the whole network. type=polygon: 'coords' as [[lon,lat],...]. Size classes: S ~70 nodes, M ~120-210, L ~380-450, XL island.",
+  "instances": [
+    {
+      "name": "SG-S-Yishun",
+      "type": "circle",
+      "lat": 1.429,
+      "lon": 103.8355,
+      "radius_km": 1.5
+    },
+    {
+      "name": "SG-S-Tampines",
+      "type": "circle",
+      "lat": 1.354,
+      "lon": 103.944,
+      "radius_km": 1.5
+    },
+    {
+      "name": "SG-S-JurongWest",
+      "type": "circle",
+      "lat": 1.344,
+      "lon": 103.706,
+      "radius_km": 1.5
+    },
+    {
+      "name": "SG-S-Woodlands",
+      "type": "circle",
+      "lat": 1.437,
+      "lon": 103.7865,
+      "radius_km": 1.5
+    },
+    {
+      "name": "SG-M-Yishun",
+      "type": "circle",
+      "lat": 1.429,
+      "lon": 103.8355,
+      "radius_km": 3.0
+    },
+    {
+      "name": "SG-M-SengkangPunggol",
+      "type": "circle",
+      "lat": 1.398,
+      "lon": 103.9,
+      "radius_km": 3.0
+    },
+    {
+      "name": "SG-M-JurongWest",
+      "type": "circle",
+      "lat": 1.344,
+      "lon": 103.706,
+      "radius_km": 3.0
+    },
+    {
+      "name": "SG-M-Bedok",
+      "type": "circle",
+      "lat": 1.3245,
+      "lon": 103.93,
+      "radius_km": 3.0
+    },
+    {
+      "name": "SG-L-ToaPayoh",
+      "type": "circle",
+      "lat": 1.3327,
+      "lon": 103.8471,
+      "radius_km": 4.0
+    },
+    {
+      "name": "SG-L-Tampines",
+      "type": "circle",
+      "lat": 1.354,
+      "lon": 103.944,
+      "radius_km": 5.0
+    },
+    {
+      "name": "SG-L-CBD",
+      "type": "circle",
+      "lat": 1.286,
+      "lon": 103.85,
+      "radius_km": 5.0
+    },
+    {
+      "name": "SG-XL-Island",
+      "type": "all"
+    },
+    {
+      "name": "SG-Z15-JurongWest",
+      "type": "zonal",
+      "zones": 15,
+      "town": {
+        "type": "circle",
+        "lat": 1.344,
+        "lon": 103.706,
+        "radius_km": 3.0
+      }
+    },
+    {
+      "name": "SG-Z15-Yishun",
+      "type": "zonal",
+      "zones": 15,
+      "town": {
+        "type": "circle",
+        "lat": 1.429,
+        "lon": 103.8355,
+        "radius_km": 3.0
+      }
+    },
+    {
+      "name": "SG-Z15-Woodlands",
+      "type": "zonal",
+      "zones": 15,
+      "town": {
+        "type": "circle",
+        "lat": 1.437,
+        "lon": 103.7865,
+        "radius_km": 3.0
+      }
+    },
+    {
+      "name": "SG-Z15-ChoaChuKang",
+      "type": "zonal",
+      "zones": 15,
+      "town": {
+        "type": "circle",
+        "lat": 1.384,
+        "lon": 103.747,
+        "radius_km": 3.0
+      }
+    },
+    {
+      "name": "SG-Z20-JurongWest",
+      "type": "zonal",
+      "zones": 20,
+      "town": {
+        "type": "circle",
+        "lat": 1.344,
+        "lon": 103.706,
+        "radius_km": 3.0
+      }
+    },
+    {
+      "name": "SG-Z20-Yishun",
+      "type": "zonal",
+      "zones": 20,
+      "town": {
+        "type": "circle",
+        "lat": 1.429,
+        "lon": 103.8355,
+        "radius_km": 3.0
+      }
+    },
+    {
+      "name": "SG-Z20-Woodlands",
+      "type": "zonal",
+      "zones": 20,
+      "town": {
+        "type": "circle",
+        "lat": 1.437,
+        "lon": 103.7865,
+        "radius_km": 3.0
+      }
+    },
+    {
+      "name": "SG-Z20-ChoaChuKang",
+      "type": "zonal",
+      "zones": 20,
+      "town": {
+        "type": "circle",
+        "lat": 1.384,
+        "lon": 103.747,
+        "radius_km": 3.0
+      }
+    },
+    {
+      "name": "SG-Z40-JurongWest",
+      "type": "zonal",
+      "zones": 40,
+      "town": {
+        "type": "circle",
+        "lat": 1.344,
+        "lon": 103.706,
+        "radius_km": 3.0
+      }
+    },
+    {
+      "name": "SG-Z40-Yishun",
+      "type": "zonal",
+      "zones": 40,
+      "town": {
+        "type": "circle",
+        "lat": 1.429,
+        "lon": 103.8355,
+        "radius_km": 3.0
+      }
+    },
+    {
+      "name": "SG-Z40-Woodlands",
+      "type": "zonal",
+      "zones": 40,
+      "town": {
+        "type": "circle",
+        "lat": 1.437,
+        "lon": 103.7865,
+        "radius_km": 3.0
+      }
+    },
+    {
+      "name": "SG-Z40-ChoaChuKang",
+      "type": "zonal",
+      "zones": 40,
+      "town": {
+        "type": "circle",
+        "lat": 1.384,
+        "lon": 103.747,
+        "radius_km": 3.0
+      }
+    }
+  ],
+  "_comment_zonal": "type=zonal: a whole town (circle) grouped into 'zones' zones of real stops (pipeline/s05b_zones.py). Towns were chosen as the four most self-contained (share of trips touching the town that stay inside it) among 17 candidate town centres at 3 km radius."
+}
